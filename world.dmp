@@ -1,0 +1,42 @@
+"a" = (/turf/misc/land_Turf7,/turf/misc/land_Turf8,/area)
+"b" = (/turf/misc/land_Turf7,/turf/misc/land_Turf10,/area)
+"c" = (/turf/misc/land_Turf7,/turf/misc/land_Turf9,/area)
+"d" = (/turf/misc/land_Turf7,/turf/misc/land_Turf2,/area)
+"e" = (/turf/misc/land_Turf7,/area)
+"f" = (/turf/misc/land_Turf7,/turf/misc/land_Turf3,/area)
+"g" = (/turf/misc/land_Turf4,/area)
+"h" = (/turf/misc/land_Turf6,/turf/misc/land_Turf1,/area/Metonia_City)
+"i" = (/turf/misc/land_Turf6,/area)
+
+(1,1,1) = {"
+abbbbbbbbbbbbbbbbbbbbbbbbbbbbc
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+deeeeeeeeeeeeeeeeeeeeeeeeeeeef
+gggggggggggggghggggggggggggggg
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+"}
